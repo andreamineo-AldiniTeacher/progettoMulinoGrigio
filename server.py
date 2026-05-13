@@ -3,7 +3,7 @@ from datetime import timedelta, datetime
 import sqlite3
 
 app = Flask(__name__)
-app.secret_key = 'chiave segreta'
+app.secret_key = 'la mia chiave di cifratura'
 
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(minutes=25)
 
